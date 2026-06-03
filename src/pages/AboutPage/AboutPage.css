@@ -1,0 +1,130 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.about-hero {
+  padding: 120px 0;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-size: 56px;
+  margin-bottom: 20px;
+}
+
+.about-hero p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--muted);
+}
+
+.about-info h2 {
+  font-size: 48px;
+  margin-bottom: 0 auto;
+}
+
+.about-info,
+.advantages,
+.stats,
+.workflow,
+.about-cta {
+  padding: 100px 0;
+}
+
+.about-info p {
+  max-width: 800px;
+  line-height: 1.8;
+  margin: 0 auto;
+}
+
+.advantages-grid {
+  margin-top: 40px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 20px;
+}
+
+.advantage-card {
+  background: var(--card);
+
+  border: 1px solid var(--border);
+
+  padding: 30px;
+
+  border-radius: 20px;
+}
+
+.stats-grid {
+  margin-top: 40px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+
+  text-align: center;
+}
+
+.stats-grid h3 {
+  font-size: 42px;
+  color: var(--accent);
+}
+
+.workflow-grid {
+  margin-top: 40px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+.workflow-grid div {
+  background: var(--card);
+
+  border: 1px solid var(--border);
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  text-align: center;
+}
+
+.about-cta {
+  text-align: center;
+}
+
+.about-cta p {
+  margin: 20px 0;
+}
+
+.about-cta button {
+  padding: 14px 30px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: var(--accent);
+
+  color: white;
+
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .advantages-grid,
+  .stats-grid,
+  .workflow-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero h1 {
+    font-size: 38px;
+  }
+}

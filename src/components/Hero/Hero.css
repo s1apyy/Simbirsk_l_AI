@@ -1,0 +1,111 @@
+/* Разобрать все значения,
+узнать дополнительные коды для css
+чтобы лучше понимать css */
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  padding: 120px 60px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .hero-image {
+    display: none; /* пока убираем картинку */
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-buttons button {
+    width: 100%;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+.hero-content {
+  max-width: 700px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 64px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  color: var(--muted);
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+
+  margin-bottom: 50px;
+}
+
+.hero-buttons button {
+  padding: 14px 28px;
+
+  border: none;
+
+  cursor: pointer;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+}
+
+.hero-stats {
+  display: flex;
+  justify-content: center; /* ?? */
+  gap: 40px;
+}
+
+.hero-stats h3 {
+  font-size: 32px;
+}
+
+.hero-image {
+  width: 450px;
+  height: 450px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--card);
+
+  border-radius: 20px;
+}

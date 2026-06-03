@@ -1,0 +1,35 @@
+.custom-button {
+  padding: 14px 28px;
+
+  border: none;
+  border-radius: 10px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  color: white;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.custom-button:hover {
+  transform: translateY(-3px);
+}
+
+.primary {
+  background: var(--accent);
+
+  color: white;
+
+  border: none;
+}
+
+.secondary {
+  background: transparent;
+
+  color: var(--accent);
+
+  border: 2px solid var(--accent);
+}

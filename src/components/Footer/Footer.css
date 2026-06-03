@@ -1,0 +1,104 @@
+.footer {
+  margin-top: 100px;
+  background: var(--primary);
+  color: var(--text);
+  padding: 40px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 270px;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer h3 {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.footer h4 {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.footer h5 {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.footer p {
+  color: var(--muted);
+  margin: 5px 0;
+  transition: 0.3s;
+}
+
+.footer p:hover {
+  color: var(--accent);
+}
+
+.footer p1 {
+  color: var(--muted);
+  margin: 5px 0;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  color: var(--muted);
+}
+
+.email {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.email:hover {
+  color: var(--accent);
+}
+
+.copied-message {
+  display: block;
+
+  margin-top: 10px;
+
+  color: var(--accent);
+
+  font-size: 14px;
+}
+
+.overlay {
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.7);
+
+  z-index: 2000;
+}
+
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--card);
+  color: var(--text);
+  padding: 40px;
+  border-radius: 20px;
+  min-width: 350px;
+  text-align: center;
+  z-index: 2001;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.modal h3 {
+  margin-bottom: 15px;
+  color: #4ade80;
+}
