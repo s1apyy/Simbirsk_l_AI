@@ -22,11 +22,9 @@ function Hero() {
             Каталог продукции
             </Button>
           </Link>
-        <Link to="/contacts">
           <Button >
             Оставить заявку
           </Button>
-        </Link>
         </div>
 
         <div className="hero-stats">
